@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   reproduce:
@@ -68,6 +68,18 @@ jobs:
                   assert file.stat().st_size > 1000, f"Invalid figure: {file}"
               print(f"Part {part}: {len(csvs)} tables and {len(pngs)} figures")
           PY
+      - name: Publish windfall figures and derived result tables
+        run: |
+          mkdir -p 05-windfall-investment/figures 05-windfall-investment/tables
+          cp output/figures/p5_*.png 05-windfall-investment/figures/
+          cp output/tables/p5_*.csv 05-windfall-investment/tables/
+
+      - name: Commit verified windfall results
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Publish validated windfall investment figures and results"
+          file_pattern: "05-windfall-investment/figures/* 05-windfall-investment/tables/*"
+
       - name: Upload derived tables and figures
         if: always()
         uses: actions/upload-artifact@v4
