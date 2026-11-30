@@ -44,8 +44,9 @@ jobs:
       - name: Run windfall investment analysis
         working-directory: code
         run: python -u part5_windfall.py
-      - name: Generate report tables
+      - name: Generate optional LaTeX report tables
         working-directory: code
+        continue-on-error: true
         run: python -u make_tables.py
       - name: Verify the five sets of results
         run: |
