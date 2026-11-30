@@ -16,7 +16,7 @@ A collaborative quantitative research project covering hedge-fund risk exposures
 
 ## Reproduction
 
-The prepared [repository package](https://github.com/ishita-p98/Portfolio-Management) is organized into five case-study folders, a shared `code/` directory, `Data/`, figures and tables. The scripts use NumPy, pandas, SciPy, statsmodels and Matplotlib and are designed to run with:
+The **prepared downloadable package** contains five case-study folders, a shared `code/` directory, `Data/`, figures and tables. **The GitHub repository currently contains the written case studies and dependency list only**; the Python code, datasets, tables and figures are still in the prepared ZIP and have not yet been committed. Once the package is uploaded, the scripts use NumPy, pandas, SciPy, statsmodels and Matplotlib and are designed to run with:
 
 ```bash
 python code/run_all.py
