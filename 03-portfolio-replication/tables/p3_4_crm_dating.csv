@@ -1,0 +1,9 @@
+,Value
+"corr(CRM, cross-sec. median), lag 0",-0.01768931447
+"corr(CRM, cross-sec. median), lag +5",0.4380795066
+best lag for CRM (months),5
+"CRM avg corr with other 29, as supplied",-0.03167624079
+"CRM avg corr with other 29, shifted +5m",0.2692598166
+lowest avg corr among the other 29,0.2104207464
+median avg corr among the other 29,0.3272180676
+stocks whose best lag is not 0,1

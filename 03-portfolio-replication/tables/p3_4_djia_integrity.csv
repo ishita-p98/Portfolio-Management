@@ -1,0 +1,7 @@
+,Correlation
+"corr(DJIA as supplied, Mkt factor)",-0.1195887728
+"corr(DJIA as supplied, cap-wtd 30)",-0.1442070661
+"corr(DJIA shifted +6m, Mkt factor)",0.9467604579
+"corr(DJIA shifted +6m, cap-wtd 30)",0.9459395489
+"corr(price-wtd 30, Mkt factor)",0.9134874509
+"corr(EW 30, Mkt factor)",0.9347248421

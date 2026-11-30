@@ -1,0 +1,14 @@
+,Sum,Min,Max,Gross exposure,# short,# non-zero,Effective N (1/HHI)
+i. Cap-weighted (Jan 2004),1,0.0005507749704,0.1010244801,1,0,30,18.64972484
+"ii. Cap-weighted (shares Jan 2004, prices Jun 2014)",1,0.0050671969,0.09406060231,1,0,30,21.70494335
+iii. EW alphabetically first 15 (3M-Home Depot),1,0,0.06666666667,1,0,15,15
+iv. EW alphabetically last 15 (Honeywell-Wal-Mart),1,0,0.06666666667,1,0,15,15
+v. Tangency (unconstrained),1,-0.301813633,0.362877351,4.330498219,13,30,1.069123201
+v. Tangency (long-only),1,0,0.3591365693,1,0,9,4.430570092
+vi. Minimum variance (unconstrained),1,-0.1715973908,0.2052997911,2.180758463,10,30,4.001694851
+vi. Minimum variance (long-only),1,0,0.2350961443,1,0,14,7.613277392
+vii. Inverse-volatility (naive RP),1,0.01574090491,0.05493130414,1,0,30,27.36013817
+viii. Most diversified (unconstrained),1,-0.2681295428,0.2013095322,2.516591189,8,30,2.827780294
+viii. Most diversified (long-only),1,0,0.1955722734,1,0,15,9.366422496
+ix. Equal group budget (5 x 1/5),1,0.02,0.05,1,0,30,26.51515152
+x. Equal risk contribution,1,0.01312034839,0.06869758227,1,0,30,26.08299508

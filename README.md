@@ -2,7 +2,7 @@
 
 **Portfolio Management · Fall 2026 · Frankfurt School of Finance & Management**
 
-A collaborative quantitative research project covering hedge-fund risk exposures, international momentum, equity portfolio replication, retirement allocations and long-horizon investment decisions. The work was submitted as **one five-part homework report**, not five independent assignments.
+A collaborative quantitative research project covering hedge-fund risk exposures, international momentum, equity portfolio replication, retirement allocations and long-horizon investment decisions. The work was submitted as one five-part homework report, not five independent assignments.
 
 ## Research projects
 
@@ -16,15 +16,15 @@ A collaborative quantitative research project covering hedge-fund risk exposures
 
 ## Reproduction
 
-The **prepared downloadable package** contains five case-study folders, a shared `code/` directory, `Data/`, figures and tables. **The GitHub repository currently contains the written case studies and dependency list only**; the Python code, datasets, tables and figures are still in the prepared ZIP and have not yet been committed. Once the package is uploaded, the scripts use NumPy, pandas, SciPy, statsmodels and Matplotlib and are designed to run with:
+All five source CSVs are in [`Data/`](Data/) and the original commented analysis scripts are in [`code/`](code/). The scripts expect these exact folder names. Install dependencies from [`requirements.txt`](requirements.txt), then run:
 
 ```bash
 python code/run_all.py
 ```
 
-**Validation limitation:** A complete run of the final script was not verified during packaging; the first four modules completed and the fifth generated its initial tables before the local execution time limit.
+This produces analysis tables and figures in `output/`. Curated copies of generated figures and tables are also included under each study. A complete run of the final script was **not verified** during packaging; the first four modules completed and the fifth generated its initial tables before the local execution time limit. Do not treat this as an end-to-end certified build.
 
-**Methodological cautions:** Raw returns use mixed units, the actual file dates differ from the assignment description, and three price series have documented date-alignment anomalies. The analysis retains the assignment clarification's original alignment. See each study's methodological limitations. Educational research, not investment advice.
+**Methodological cautions:** Raw returns use mixed units, the actual file dates differ from the assignment description, and three price series have documented date alignment anomalies. The analysis retains the assignment clarification's original alignment. See each case's limitations and the group's report for exact conventions. No claim is made that the numerical outputs represent current investment advice.
 
 ## Acknowledgements
 

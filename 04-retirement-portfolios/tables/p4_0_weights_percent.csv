@@ -1,0 +1,17 @@
+,i. 60/40 baseline (SPY/TLT),ii. Global equity (IWM/FEZ/EEM) + TLT,iii. SPY + diversified credit (AGG/JNK/LQD),iv. EW 4 equity + EW 4 bond ETFs,v. Equity factors (MTUM/SIZE/VLUE/USMV) + TLT,vi. SPY + alternatives (USRT/QAI/IGF/PSP),vii. Equal weight all 16 ETFs
+SPY,60,0,60,15,0,60,6.25
+IWM,0,30,0,15,0,0,6.25
+FEZ,0,15,0,15,0,0,6.25
+EEM,0,15,0,15,0,0,6.25
+TLT,40,40,0,10,40,0,6.25
+AGG,0,0,13.33333333,10,0,0,6.25
+JNK,0,0,13.33333333,10,0,0,6.25
+LQD,0,0,13.33333333,10,0,0,6.25
+MTUM,0,0,0,0,15,0,6.25
+SIZE,0,0,0,0,15,0,6.25
+VLUE,0,0,0,0,15,0,6.25
+USMV,0,0,0,0,15,0,6.25
+USRT,0,0,0,0,0,10,6.25
+QAI,0,0,0,0,0,10,6.25
+IGF,0,0,0,0,0,10,6.25
+PSP,0,0,0,0,0,10,6.25
