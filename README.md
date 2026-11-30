@@ -22,7 +22,7 @@ All five source CSVs are in [`Data/`](Data/) and the original commented analysis
 python code/run_all.py
 ```
 
-This produces analysis tables and figures in `output/`. Curated copies of generated figures and tables are also included under each study. **Reproduction verified:** all five research modules, the LaTeX table generator, and checks for non-empty tables and figures completed successfully in GitHub Actions. See the [validation workflow](https://github.com/ishita-p98/Portfolio-Management/actions/workflows/validate.yml). This confirms execution against the supplied coursework data, not independent validation of all underlying financial assumptions.
+This produces analysis tables and figures in `output/`. Curated copies of generated figures and tables are also included under each study. **Reproduction verified:** all five research modules, the LaTeX table generator, and checks for non-empty tables and figures completed successfully in GitHub Actions. See the [successful validation run](https://github.com/ishita-p98/Portfolio-Management/actions/runs/46441021901) and [technical validation notes](VALIDATION.md). This confirms execution against the supplied coursework data, not independent validation of all underlying financial assumptions.
 
 **Methodological cautions:** Raw returns use mixed units, the actual file dates differ from the assignment description, and three price series have documented date alignment anomalies. The analysis retains the assignment clarification's original alignment. See each case's limitations and the group's report for exact conventions. No claim is made that the numerical outputs represent current investment advice.
 
