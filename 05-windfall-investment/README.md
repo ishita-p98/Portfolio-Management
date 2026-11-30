@@ -20,6 +20,20 @@ Returns use US factors but balances are denominated in euros without EUR/USD mod
 
 ## Figures
 
+![Thirty-year portfolio outcomes by starting month](figures/p5_by_startdate.png)
+
+*Original model output: the wide dispersion of terminal wealth, return and volatility across 30-year investment windows demonstrates sequence and starting-date risk.*
+
+![Buy-and-hold allocation trade-offs](figures/p5_policy_summary.png)
+
+*Original model output: terminal wealth, volatility and Sharpe ratio across initial equity allocations. Weights drift after inception because there is no rebalancing.*
+
+![Perfect-foresight timing versus buy-and-hold](figures/p5_timing.png)
+
+*Original model output: hypothetical market timing assumes advance knowledge of the best months and is not an implementable forecast.*
+
+
+
 ## Reproduced tables
 
 - [p5 1 paths 00](tables/p5_1_paths_00.csv)
